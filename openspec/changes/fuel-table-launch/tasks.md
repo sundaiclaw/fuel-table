@@ -1,0 +1,12 @@
+- [ ] 1. Build the station browser
+  - [ ] 1.1 Create the table view, filters, and detail panel
+  - [ ] 1.2 Create a companion map-like view
+- [ ] 2. Add station interactions
+  - [ ] 2.1 Add report-price flow and state updates
+  - [ ] 2.2 Add directions/share actions
+- [ ] 3. Add AI advisor
+  - [ ] 3.1 Build OpenRouter-backed recommendation endpoint
+  - [ ] 3.2 Render AI recommendation in the UI
+- [ ] 4. Verify and ship
+  - [ ] 4.1 Run local checks
+  - [ ] 4.2 Deploy and publish to Sundai
