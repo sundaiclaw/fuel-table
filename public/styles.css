@@ -1,0 +1,52 @@
+:root {
+  --bg: #08111b;
+  --panel: rgba(13, 22, 35, 0.9);
+  --border: rgba(255,255,255,0.08);
+  --text: #f8fafc;
+  --muted: #93a4b7;
+  --accent: #38bdf8;
+  --good: #22c55e;
+  --warn: #f59e0b;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, sans-serif; color: var(--text); background: radial-gradient(circle at top, #12243b, #08111b 55%); }
+.shell { max-width: 1400px; margin: 0 auto; padding: 28px 18px 50px; }
+.hero { display: flex; justify-content: space-between; gap: 18px; align-items: end; margin-bottom: 20px; }
+.eyebrow { text-transform: uppercase; letter-spacing: 0.18em; color: var(--accent); font-size: 12px; }
+h1 { margin: 8px 0 12px; font-size: clamp(2.4rem, 6vw, 4.6rem); }
+.subcopy { max-width: 760px; color: var(--muted); line-height: 1.6; }
+.hero-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+select, input, button { font: inherit; border-radius: 14px; border: 1px solid var(--border); background: rgba(255,255,255,0.05); color: var(--text); padding: 12px 14px; }
+button { cursor: pointer; background: linear-gradient(135deg, #38bdf8, #34d399); color: #041018; font-weight: 800; }
+.grid { display: grid; grid-template-columns: 1.3fr 0.9fr; gap: 18px; }
+.stack { display: grid; gap: 18px; align-content: start; }
+.panel { background: var(--panel); border: 1px solid var(--border); border-radius: 24px; padding: 18px; box-shadow: 0 20px 60px rgba(0,0,0,0.35); }
+.toolbar { display: grid; grid-template-columns: 1.2fr 0.8fr 0.8fr; gap: 10px; margin-bottom: 14px; }
+.table-wrap { overflow: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 14px 12px; border-bottom: 1px solid rgba(255,255,255,0.06); vertical-align: top; }
+tr.station-row { cursor: pointer; }
+tr.station-row:hover, tr.station-row.active { background: rgba(56,189,248,0.08); }
+.station-name { font-weight: 700; }
+.small { font-size: 0.88rem; color: var(--muted); }
+.tag { display: inline-block; padding: 6px 10px; border-radius: 999px; background: rgba(255,255,255,0.07); color: var(--text); font-size: 12px; margin: 3px 6px 0 0; }
+.section-head { display: flex; justify-content: space-between; gap: 10px; align-items: center; margin-bottom: 12px; }
+.section-head h2 { margin: 0; font-size: 1.05rem; }
+.pill { background: rgba(255,255,255,0.07); padding: 8px 12px; border-radius: 999px; color: var(--muted); font-size: 12px; }
+.empty { color: var(--muted); }
+.map { position: relative; min-height: 300px; border-radius: 18px; background: linear-gradient(180deg, rgba(56,189,248,0.08), rgba(52,211,153,0.08)); border: 1px dashed rgba(255,255,255,0.12); overflow: hidden; }
+.map::before, .map::after { content: ''; position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px); background-size: 42px 42px; }
+.pin { position: absolute; transform: translate(-50%, -50%); background: #0f172a; border: 2px solid var(--accent); padding: 8px 10px; border-radius: 14px; font-size: 12px; min-width: 120px; z-index: 1; }
+.pin.active { border-color: var(--good); box-shadow: 0 0 0 4px rgba(34,197,94,0.18); }
+.detail-card h3 { margin: 0 0 6px; }
+.detail-card p { margin: 0 0 10px; color: var(--muted); }
+.fuel-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 14px 0; }
+.metric { background: rgba(255,255,255,0.05); border-radius: 16px; padding: 12px; }
+.metric strong { display: block; font-size: 1.2rem; margin-top: 6px; }
+.report-form { display: grid; grid-template-columns: 1fr 1fr auto; gap: 10px; margin-top: 14px; }
+.inline-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+.ai-card { background: rgba(255,255,255,0.04); border: 1px solid var(--border); border-radius: 18px; padding: 14px; }
+.ai-card h3 { margin: 0 0 8px; }
+.ai-card ul { margin: 10px 0 0 20px; padding: 0; color: var(--muted); }
+@media (max-width: 1050px) { .grid { grid-template-columns: 1fr; } .hero { display: grid; } }
+@media (max-width: 720px) { .toolbar, .report-form { grid-template-columns: 1fr; } }

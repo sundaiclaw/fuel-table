@@ -1,0 +1,67 @@
+[
+  {
+    "id": "station-1",
+    "name": "North Loop Fuel",
+    "brand": "Indie",
+    "distance": 1.2,
+    "address": "142 Market St",
+    "hours": "Open 24/7",
+    "rating": 4.6,
+    "amenities": ["Coffee", "Restrooms", "ATM"],
+    "fuels": {"Regular": 3.79, "Premium": 4.19, "Diesel": 4.29},
+    "x": 18,
+    "y": 28
+  },
+  {
+    "id": "station-2",
+    "name": "Orbit Gas Hub",
+    "brand": "Orbit",
+    "distance": 2.8,
+    "address": "5 River Ave",
+    "hours": "Open until 11pm",
+    "rating": 4.2,
+    "amenities": ["Car Wash", "Snacks"],
+    "fuels": {"Regular": 3.65, "Premium": 4.05, "Diesel": 4.22},
+    "x": 45,
+    "y": 52
+  },
+  {
+    "id": "station-3",
+    "name": "Mainline Energy",
+    "brand": "Mainline",
+    "distance": 4.1,
+    "address": "810 Pine Blvd",
+    "hours": "Open until 10pm",
+    "rating": 4.8,
+    "amenities": ["EV Chargers", "Cafe", "Restrooms"],
+    "fuels": {"Regular": 3.92, "Premium": 4.31, "Diesel": 4.35},
+    "x": 68,
+    "y": 34
+  },
+  {
+    "id": "station-4",
+    "name": "Budget Barrel",
+    "brand": "Budget Barrel",
+    "distance": 3.6,
+    "address": "61 Harbor Rd",
+    "hours": "Open 24/7",
+    "rating": 3.9,
+    "amenities": ["ATM"],
+    "fuels": {"Regular": 3.58, "Premium": 3.97, "Diesel": 4.11},
+    "x": 30,
+    "y": 72
+  },
+  {
+    "id": "station-5",
+    "name": "Sunset Service",
+    "brand": "Sunset",
+    "distance": 5.4,
+    "address": "900 Sunset Dr",
+    "hours": "Open until midnight",
+    "rating": 4.4,
+    "amenities": ["Restrooms", "Food", "Air Pump"],
+    "fuels": {"Regular": 3.71, "Premium": 4.14, "Diesel": 4.18},
+    "x": 80,
+    "y": 70
+  }
+]
